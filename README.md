@@ -1,0 +1,1 @@
+# Bayalagsaikhan-Amarsanaa-HW1
